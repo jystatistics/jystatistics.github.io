@@ -87,8 +87,14 @@ cv:
         details: Project lead. Self-supervised transformer model for biological aging trajectories across harmonized multi-cohort data. Awarded Aug 2026; project period Sep 2026 – Mar 2027.
       - label: "NIH/NIA K99/R00 Pathway to Independence Award: PoA-HyTrax"
         details: Principal Investigator. Submitted Oct 2026.
+      - label: "Amazon Web Services (AWS) Research Grant ($9,000)"
+        details: Cloud computing credits for large-scale genomic analysis. Awarded Apr 2020.
       - label: "NIH/NIA F99/K00 Predoctoral to Postdoctoral Transition Award"
-        details: Principal Investigator (applicant). Personalized fracture trajectory model. Submitted Oct 2024.
+        details: Principal Investigator (applicant). Personalized fracture trajectory model. Submitted Oct 2024; not funded.
+      - label: "NIH/NIA R01AG080017 (PI: Qing Wu), Dec 2023 – Nov 2027"
+        details: Lead graduate research assistant, methodological collaborator and grant writer. Generated preliminary data (NHANES and machine-learning analyses), drafted data-integration aims, and reviewed the statistical methods.
+      - label: "NIH/NIMHD R21MD013681 (PI: Qing Wu), Dec 2021 – Jun 2025"
+        details: Graduate research assistant, methodological collaborator and grant writer. Generated preliminary data on racial differences in fracture risk and drafted technical sections.
 
     Awards:
       - title: InnovAGE Fellowship (Cohort 6)
@@ -129,6 +135,8 @@ cv:
         details: "Transforming Fracture Prediction in Older Men: A Genomics-AI Synergy"
 
     Teaching:
+      - label: "P8493: Introduction to Life Course Epidemiology, Columbia University (Fall 2026)"
+        details: Guest lecture on systematic review and meta-analysis; mentoring nine students through a PROSPERO-registered meta-analysis.
       - label: "BMI 7050: Meta-Analysis, The Ohio State University (Autumn 2024, Summer 2025)"
         details: Guest lecturer and course designer.
       - label: "BMI 5780: Programming for Biomedical Informatics, The Ohio State University (Autumn 2023)"
@@ -137,6 +145,8 @@ cv:
         details: Teaching assistant.
 
     Service:
+      - label: Invited panelist, OSU Biomedical Sciences Graduate Program orientation (Jun 2026)
+        details: "Panel: Where You Are Going: From Research to Dissertation to Career."
       - label: Journal reviewer
         details: npj Digital Medicine, Scientific Reports, Journal of Big Data, Clinical and Translational Metabolism, Lipids in Health and Disease, Journal of Orthopaedic Surgery and Research, Clinical Proteomics, PeerJ. Abstract reviewer, ASBMR 2026.
       - label: President, Ohio KSEA Young Generation Group (2024 – 2025)
@@ -151,3 +161,5 @@ cv:
         keywords: "PLINK, GCTA, BCFtools"
       - name: Computing
         keywords: "AWS, HPC (OpenMP, MPI), GPU"
+      - name: Data standards
+        keywords: "SQL, data warehousing, OMOP common data model"
